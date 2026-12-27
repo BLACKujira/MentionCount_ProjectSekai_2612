@@ -1,6 +1,46 @@
 # Project SEAKI 昵称统计（2026年12月）
 
+视频待发布...
+
+## 统计样本
+
+样本于2026年12月15日从 [Sekai Viewer](https://github.com/Sekai-World/sekai-viewer) 的CDN和 [sekai-master-db-diff
+](https://github.com/Sekai-World/sekai-master-db-diff) 获取。包括主线剧情、活动剧情（回忆活动除外）、地图对话、卡面剧情、Live对话、MySEKAI对话、系统语音以及部分特殊剧情
+
+## 使用工具
+
+本次统计使用 [AdaptableDialogAnalyzer](https://github.com/BLACKujira/AdaptableDialogAnalyzer) 完成，但使用了 [SekaiTools](https://github.com/BLACKujira/SekaiTools) 进行流程化的视频制作。
+
+项目文件中 `MCM.zip` 为 AdaptableDialogAnalyzer 兼容的统计结果，`NCM.7z` 为 [SekaiTools](https://github.com/BLACKujira/SekaiTools) 兼容的统计结果，后者由前者转换而成，两者数据一致。
+
+## 昵称定义
+
+Definition 文件夹存放本次统计使用的昵称定义
+
+- [Common.json](Definition/Common.json) 为通用的昵称定义，其中的正则表达式适用于所有角色的台词。
+- [Unidentified.json](Definition/Unidentified.json) 为无法由程序判断的昵称定义，用于收集这些台词进行手动标注。
+- Specific_XX.json 为适用于特定角色的昵称定义
+  - [Specific_02.json](Definition/Specific_02.json) — 咲希
+  - [Specific_04.json](Definition/Specific_04.json) — 志歩
+  - [Specific_05.json](Definition/Specific_05.json) — みのり
+  - [Specific_07.json](Definition/Specific_07.json) — 愛莉
+  - [Specific_09.json](Definition/Specific_09.json) — こはね
+  - [Specific_10.json](Definition/Specific_10.json) — 杏
+  - [Specific_11.json](Definition/Specific_11.json) — 彰人
+  - [Specific_13.json](Definition/Specific_13.json) — 司
+  - [Specific_14.json](Definition/Specific_14.json) — えむ
+  - [Specific_15.json](Definition/Specific_15.json) — 寧々
+  - [Specific_16.json](Definition/Specific_16.json) — 類
+  - [Specific_17.json](Definition/Specific_17.json) — 奏
+  - [Specific_18.json](Definition/Specific_18.json) — まふゆ
+  - [Specific_19.json](Definition/Specific_19.json) — 絵名
+  - [Specific_20.json](Definition/Specific_20.json) — 瑞希
+  - [Specific_22.json](Definition/Specific_22.json) — リン
+  - [Specific_24.json](Definition/Specific_24.json) — ルカ
+
 ## 提及矩阵
+
+Matched 文件夹存放本次统计匹配到的所有台词，点击下方矩阵中的数字可跳转到对应文件
 
 | 说话人 ＼ 被提及人 | 一歌 | 咲希 | 穂波 | 志歩 | みのり | 遥 | 愛莉 | 雫 | こはね | 杏 | 彰人 | 冬弥 | 司 | えむ | 寧々 | 類 | 奏 | まふゆ | 絵名 | 瑞希 | ミク | リン | レン | ルカ | MEIKO | KAITO |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
