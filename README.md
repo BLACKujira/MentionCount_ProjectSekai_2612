@@ -11,7 +11,7 @@
 
 本次统计使用 [AdaptableDialogAnalyzer](https://github.com/BLACKujira/AdaptableDialogAnalyzer) 完成，但使用了 [SekaiTools](https://github.com/BLACKujira/SekaiTools) 进行流程化的视频制作。
 
-项目文件中 `MCM.zip` 为 AdaptableDialogAnalyzer 兼容的统计结果，`NCM.7z` 为 [SekaiTools](https://github.com/BLACKujira/SekaiTools) 兼容的统计结果，后者由前者转换而成，两者数据一致。
+项目文件中 `MCM.zip` 为 [AdaptableDialogAnalyzer](https://github.com/BLACKujira/AdaptableDialogAnalyzer) 兼容的统计结果，`NCM.7z` 为 [SekaiTools](https://github.com/BLACKujira/SekaiTools) 兼容的统计结果，后者由前者转换而成，两者数据一致。
 
 ## 昵称定义
 
