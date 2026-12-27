@@ -1,4 +1,4 @@
-# Project SEAKI 昵称统计（2026年12月）
+# Project SEKAI 昵称统计（2026年12月）
 
 视频待发布...
 
