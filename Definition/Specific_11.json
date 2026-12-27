@@ -1,0 +1,17 @@
+{
+    "speakerId": 11,
+    "nicknameLists": [
+        {
+            "mentionedPersonId": 8,
+            "nicknames": [
+                "日野森さん"
+            ]
+        },
+        {
+            "mentionedPersonId": 19,
+            "nicknames": [
+                "姉"
+            ]
+        }
+    ]
+}

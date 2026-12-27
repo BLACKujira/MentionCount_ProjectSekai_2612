@@ -1,0 +1,18 @@
+{
+    "speakerId": 4,
+    "nicknameLists": [
+        {
+            "mentionedPersonId": 8,
+            "nicknames": [
+                "お姉ちゃん",
+                "おねえちゃん"
+            ]
+        },
+        {
+            "mentionedPersonId": 19,
+            "nicknames": [
+                "東雲さん"
+            ]
+        }
+    ]
+}

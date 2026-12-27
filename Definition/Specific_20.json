@@ -1,0 +1,29 @@
+{
+    "speakerId": 20,
+    "nicknameLists": [
+        {
+            "mentionedPersonId": 11,
+            "nicknames": [
+                "弟くん"
+            ]
+        },
+        {
+            "mentionedPersonId": 17,
+            "nicknames": [
+                "(?<![A-Za-z])K(?![A-Za-z])"
+            ]
+        },
+        {
+            "mentionedPersonId": 18,
+            "nicknames": [
+                "雪(?![平女景合])"
+            ]
+        },
+        {
+            "mentionedPersonId": 20,
+            "nicknames": [
+                "Amia"
+            ]
+        }
+    ]
+}

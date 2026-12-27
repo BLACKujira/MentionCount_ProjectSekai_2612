@@ -1,0 +1,83 @@
+{
+    "speakerId": 2,
+    "nicknameLists": [
+        {
+            "mentionedPersonId": 1,
+            "nicknames": [
+                "いっちゃ.??ん",
+                "いっちゃん"
+            ]
+        },
+        {
+            "mentionedPersonId": 3,
+            "nicknames": [
+                "ほなちゃ.??ん",
+                "ほなちゃん"
+            ]
+        },
+        {
+            "mentionedPersonId": 4,
+            "nicknames": [
+                "しほちゃ.??ん",
+                "しほちゃん"
+            ]
+        },
+        {
+            "mentionedPersonId": 6,
+            "nicknames": [
+                "はるかちゃ",
+                "はるかちゃん"
+            ]
+        },
+        {
+            "mentionedPersonId": 7,
+            "nicknames": [
+                "あいり",
+                "あいり先輩"
+            ]
+        },
+        {
+            "mentionedPersonId": 8,
+            "nicknames": [
+                "しずく",
+                "しずく先輩"
+            ]
+        },
+        {
+            "mentionedPersonId": 12,
+            "nicknames": [
+                "とーやくん"
+            ]
+        },
+        {
+            "mentionedPersonId": 13,
+            "nicknames": [
+                "お兄ちゃん"
+            ]
+        },
+        {
+            "mentionedPersonId": 16,
+            "nicknames": [
+                "るいさん"
+            ]
+        },
+        {
+            "mentionedPersonId": 17,
+            "nicknames": [
+                "かなでさん"
+            ]
+        },
+        {
+            "mentionedPersonId": 19,
+            "nicknames": [
+                "東雲さん"
+            ]
+        },
+        {
+            "mentionedPersonId": 20,
+            "nicknames": [
+                "みずきちゃん"
+            ]
+        }
+    ]
+}

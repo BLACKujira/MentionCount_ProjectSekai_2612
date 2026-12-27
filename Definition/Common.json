@@ -1,0 +1,196 @@
+{
+    "speakerId": -1,
+    "nicknameLists": [
+        {
+            "mentionedPersonId": 1,
+            "nicknames": [
+                "星乃",
+                "一歌"
+            ]
+        },
+        {
+            "mentionedPersonId": 2,
+            "nicknames": [
+                "咲希",
+                "天馬咲希"
+            ]
+        },
+        {
+            "mentionedPersonId": 3,
+            "nicknames": [
+                "望月",
+                "穂波"
+            ]
+        },
+        {
+            "mentionedPersonId": 4,
+            "nicknames": [
+                "志歩",
+                "しぃちゃん",
+                "日野森志歩"
+            ]
+        },
+        {
+            "mentionedPersonId": 5,
+            "nicknames": [
+                "花里",
+                "みのり"
+            ]
+        },
+        {
+            "mentionedPersonId": 6,
+            "nicknames": [
+                "桐谷",
+                "遥(?!かに)"
+            ]
+        },
+        {
+            "mentionedPersonId": 7,
+            "nicknames": [
+                "桃井",
+                "愛莉"
+            ]
+        },
+        {
+            "mentionedPersonId": 8,
+            "nicknames": [
+                "雫",
+                "日野森雫"
+            ]
+        },
+        {
+            "mentionedPersonId": 9,
+            "nicknames": [
+                "小豆沢",
+                "こはね"
+            ]
+        },
+        {
+            "mentionedPersonId": 10,
+            "nicknames": [
+                "白石",
+                "杏"
+            ]
+        },
+        {
+            "mentionedPersonId": 11,
+            "nicknames": [
+                "彰人",
+                "東雲くん",
+                "東雲彰人"
+            ]
+        },
+        {
+            "mentionedPersonId": 12,
+            "nicknames": [
+                "青柳",
+                "冬弥",
+                "とやくん",
+                "トヤクン"
+            ]
+        },
+        {
+            "mentionedPersonId": 13,
+            "nicknames": [
+                "(?<!寿)司(?![会令書法祭教馬])",
+                "天馬くん",
+                "天馬司"
+            ]
+        },
+        {
+            "mentionedPersonId": 14,
+            "nicknames": [
+                "鳳",
+                "えむ"
+            ]
+        },
+        {
+            "mentionedPersonId": 15,
+            "nicknames": [
+                "草薙",
+                "寧々",
+                "ねねちゃん",
+                "ねねっち"
+            ]
+        },
+        {
+            "mentionedPersonId": 16,
+            "nicknames": [
+                "神代",
+                "(?<![書種麺同部人分衣食米茶酒薬魚鳥獣虫親乳])類(?![似型語])"
+            ]
+        },
+        {
+            "mentionedPersonId": 17,
+            "nicknames": [
+                "宵崎",
+                "(?<![吹伴演間前協合独重星])奏(?![で者楽法功上])"
+            ]
+        },
+        {
+            "mentionedPersonId": 18,
+            "nicknames": [
+                "朝比奈",
+                "まふゆ"
+            ]
+        },
+        {
+            "mentionedPersonId": 19,
+            "nicknames": [
+                "絵名",
+                "東雲絵名",
+                "しのののめさん",
+                "えななん"
+            ]
+        },
+        {
+            "mentionedPersonId": 20,
+            "nicknames": [
+                "暁山",
+                "瑞希"
+            ]
+        },
+        {
+            "mentionedPersonId": 21,
+            "nicknames": [
+                "初音",
+                "ミク"
+            ]
+        },
+        {
+            "mentionedPersonId": 22,
+            "nicknames": [
+                "(?<![ァ-ヺ])リン(?![ァ-ヺ])"
+            ]
+        },
+        {
+            "mentionedPersonId": 23,
+            "nicknames": [
+                "(?<![ァ-ヺ])レン(?![ァ-ヺ])"
+            ]
+        },
+        {
+            "mentionedPersonId": 24,
+            "nicknames": [
+                "巡音",
+                "ルカ"
+            ]
+        },
+        {
+            "mentionedPersonId": 25,
+            "nicknames": [
+                "MEIKO",
+                "メイコ",
+                "めちゃん",
+                "めーちゃん"
+            ]
+        },
+        {
+            "mentionedPersonId": 26,
+            "nicknames": [
+                "KAITO",
+                "カイト"
+            ]
+        }
+    ]
+}

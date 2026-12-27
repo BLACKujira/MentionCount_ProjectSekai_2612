@@ -1,0 +1,24 @@
+{
+    "speakerId": 18,
+    "nicknameLists": [
+        {
+            "mentionedPersonId": 8,
+            "nicknames": [
+                "日野森",
+                "日野森さん"
+            ]
+        },
+        {
+            "mentionedPersonId": 17,
+            "nicknames": [
+                "(?<![A-Za-z])K(?![A-Za-z])"
+            ]
+        },
+        {
+            "mentionedPersonId": 20,
+            "nicknames": [
+                "Amia"
+            ]
+        }
+    ]
+}

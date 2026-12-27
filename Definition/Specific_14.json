@@ -1,0 +1,23 @@
+{
+    "speakerId": 14,
+    "nicknameLists": [
+        {
+            "mentionedPersonId": 7,
+            "nicknames": [
+                "愛莉ちゃんセンパイ"
+            ]
+        },
+        {
+            "mentionedPersonId": 8,
+            "nicknames": [
+                "日野森センパイ"
+            ]
+        },
+        {
+            "mentionedPersonId": 18,
+            "nicknames": [
+                "朝比奈センパイ"
+            ]
+        }
+    ]
+}

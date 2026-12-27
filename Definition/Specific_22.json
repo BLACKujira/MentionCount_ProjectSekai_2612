@@ -1,0 +1,38 @@
+{
+    "speakerId": 22,
+    "nicknameLists": [
+        {
+            "mentionedPersonId": 1,
+            "nicknames": [
+                "いっち",
+                "いっちー"
+            ]
+        },
+        {
+            "mentionedPersonId": 2,
+            "nicknames": [
+                "サッキ",
+                "サッキー"
+            ]
+        },
+        {
+            "mentionedPersonId": 3,
+            "nicknames": [
+                "ほなっち"
+            ]
+        },
+        {
+            "mentionedPersonId": 4,
+            "nicknames": [
+                "しほぴょん",
+                "しほっち"
+            ]
+        },
+        {
+            "mentionedPersonId": 25,
+            "nicknames": [
+                "めーこ姉"
+            ]
+        }
+    ]
+}
