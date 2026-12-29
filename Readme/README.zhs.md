@@ -1,5 +1,8 @@
 # Project SEKAI 昵称统计（2026年12月）
 
+![Preview1](Image/Preview1.png)
+![Preview2](Image/Preview2.png)
+
 视频待发布...
 
 ## 统计样本

@@ -2,6 +2,9 @@
 
 # Project SEKAI Mention Count (December 2026)
 
+![Preview1](Readme/Image/Preview1.png)
+![Preview2](Readme/Image/Preview2.png)
+
 Video coming soon...
 
 ## Sample

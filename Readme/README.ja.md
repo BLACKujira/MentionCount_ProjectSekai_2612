@@ -1,5 +1,8 @@
 # Project SEKAI 言及数の集計（2026年12月）
 
+![Preview1](Image/Preview1.png)
+![Preview2](Image/Preview2.png)
+
 動画は公開準備中です...
 
 ## 集計サンプル
