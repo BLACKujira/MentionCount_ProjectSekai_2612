@@ -3,7 +3,12 @@
 ![Preview1](Image/Preview1.png)
 ![Preview2](Image/Preview2.png)
 
-视频待发布...
+## 视频
+
+- 中文（BiliBili）：[【PJSK】统计角色之间在对话中提到对方的次数（截至229期活动）](https://www.bilibili.com/video/BV1H72kz9Erv/)
+- 日本語（YouTube）：[【プロセカ】キャラクターたちがお互いの名前を呼んだ回数を数えてみました](https://youtu.be/18_I0_PWJSQ)
+- 日本語（NicoNico）：[【プロセカ】キャラクターたちがお互いの名前を呼んだ回数を数えてみました](https://www.nicovideo.jp/watch/sm47242506)
+- English（YouTube）：[Project SEKAI | How Many Times Characters Mention Each Other?](https://youtu.be/Ctl-i1gReS8)
 
 ## 统计样本
 
